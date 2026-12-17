@@ -10,7 +10,7 @@ const inter = Inter({
 });
 
 const ibm_plex_mono = IBM_Plex_Mono({
-  variable: "--font-ibm-plex-mono",
+  variable: "--font-plex-mono",
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
 });

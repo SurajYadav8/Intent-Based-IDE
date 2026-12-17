@@ -11,6 +11,10 @@ export const useFilePath = (fileId: Id<"files"> | null) => {
     return useQuery(api.files.getFilePath, fileId ? { id: fileId } : "skip");
 };
 
+export const useUpdateFile = () => {
+    return useMutation(api.files.updateFileContent);
+}
+
 export const useCreateFile = () => {
     
     return useMutation(api.files.createFile);
